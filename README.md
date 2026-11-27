@@ -28,6 +28,11 @@ A subsequent SU(2) recoupling audit exposed the central mathematical limitation 
 
 So far, the outcome has provided a concrete pre-OR operator architecture for FAOCC–LQG: standard EPRL amplitudes remain intact, while an additional covariant operator selects a more concentrated subset of quantum-geometric support. The construction does not yet establish objective collapse. The next step is to determine whether independently defined angle, volume, shape, Regge-curvature, quasilocal-energy, or matter-density operators can explain the successful empirical operator and be promoted to a two-history, energy-valued functional capable of supporting a physical collapse timescale and stochastic branch-selection dynamics.
 
+The S₅ construction in FAOCC–LQG tests whether a geometric comparison survives consistent relabeling of the five boundary tetrahedra, including spin labels, tensor axes and recoupling conventions. Its 120 group elements describe permutations; they do not establish 120 physically distinct states or a reduction to 60 physical histories. Earlier finite-sector tests supported covariance of the relational-subspace projector under the specified transport assumptions. In the current 40.9 program, B-R2 and C qualify a sector-conditioned shape observable and its local derivatives, while equivalence to the historical D₂ diagnostic remains unestablished. The H-series addresses a separate problem: normalized Haar averaging over SU(2) to qualify proposal-density denominators for matched amplitude-estimator comparisons. Antipodal pairing accelerates the density quadrature within its demonstrated scope. These results support consistent representation and numerical evaluation; they do not establish independent physical correspondence, an objective-reduction law, a gravitational reduction energy or a physical collapse timescale.
+
+### More information
+
+Visit [Inoculus](https://www.inoculus.com) for more information about the FAOCC and FAOCC–LQG research programs.
 
 <img width="1448" height="1086" alt="EPRL Spin-foam L2" src="https://github.com/user-attachments/assets/25ffea90-038f-4740-adf9-9f85823d8f11" />
 
@@ -38,6 +43,9 @@ So far, the outcome has provided a concrete pre-OR operator architecture for FAO
 <img width="1149" height="1369" alt="EPRL_120orbit_OR" src="https://github.com/user-attachments/assets/4bd808e3-72a1-401e-bdc7-fe9f15af9209" />
 
 <img width="1149" height="1369" alt="ERPL_OR_view" src="https://github.com/user-attachments/assets/3dfde428-4ee2-46c0-9464-c03557e0a1fc" />
+
+<img width="800" height="953" alt="image" src="https://github.com/user-attachments/assets/1e44f157-e429-434d-a804-3d95fb79251a" />
+
 
 # Acknowledgements
 This project builds upon and utilizes the following open-source works:
